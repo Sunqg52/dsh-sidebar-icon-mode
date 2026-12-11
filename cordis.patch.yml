@@ -1,0 +1,5 @@
+- insert:
+    - id: sidebar-rail-mode
+      name: '@local/sidebar-rail-mode'
+      config:
+        mode: hidden

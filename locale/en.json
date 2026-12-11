@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sidebar icon rail",
+    "description": "Choose whether the collapsed sidebar disappears entirely or keeps a column of icons.",
+    "detail": "docs/DETAIL.md"
+  }
+}
